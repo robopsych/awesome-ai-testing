@@ -21,6 +21,7 @@
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source ML observability for LLMs with tracing and evaluation.
 - [TruLens](https://github.com/truera/trulens) - Evaluation and tracking for LLM applications with feedback functions.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework for evaluating LLMs and AI systems from OpenAI.
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Measures responses from AI applications through the NeoMundi API and returns signals with sources for review.
 
 ## Articles & Tutorials
 
